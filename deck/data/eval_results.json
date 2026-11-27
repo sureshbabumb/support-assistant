@@ -1,0 +1,164 @@
+[
+  {
+    "question": "Who won the 2022 football world cup?",
+    "category": "out_of_scope",
+    "expected_intent": "chitchat",
+    "intent": "chitchat",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "chitchat"
+    ]
+  },
+  {
+    "question": "I want to speak to a real person.",
+    "category": "escalation",
+    "expected_intent": "human_request",
+    "intent": "human_request",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "escalate"
+    ]
+  },
+  {
+    "question": "Please refund order 1003.",
+    "category": "refunds",
+    "expected_intent": "refund_request",
+    "intent": "refund_request",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "refund_check"
+    ]
+  },
+  {
+    "question": "I'd like a refund for order 1001 please.",
+    "category": "refunds",
+    "expected_intent": "refund_request",
+    "intent": "refund_request",
+    "route_accuracy": 1.0,
+    "correctness": 0.5,
+    "path": [
+      "classify",
+      "refund_check",
+      "refund_approval",
+      "refund_finalize"
+    ]
+  },
+  {
+    "question": "What's the status of order 1004?",
+    "category": "orders",
+    "expected_intent": "order_status",
+    "intent": "order_status",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "order_agent",
+      "order_tools",
+      "order_agent"
+    ]
+  },
+  {
+    "question": "Where is my order 1002?",
+    "category": "orders",
+    "expected_intent": "order_status",
+    "intent": "order_status",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "order_agent",
+      "order_tools",
+      "order_agent"
+    ]
+  },
+  {
+    "question": "Which payment methods do you accept?",
+    "category": "payments",
+    "expected_intent": "policy_question",
+    "intent": "policy_question",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "retrieve",
+      "grade",
+      "generate"
+    ]
+  },
+  {
+    "question": "Can I return a clearance item I changed my mind about?",
+    "category": "returns",
+    "expected_intent": "policy_question",
+    "intent": "policy_question",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "retrieve",
+      "grade",
+      "generate"
+    ]
+  },
+  {
+    "question": "What does the warranty cover and does it include accidental damage?",
+    "category": "warranty",
+    "expected_intent": "policy_question",
+    "intent": "policy_question",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "retrieve",
+      "grade",
+      "generate"
+    ]
+  },
+  {
+    "question": "Is shipping free?",
+    "category": "shipping",
+    "expected_intent": "policy_question",
+    "intent": "policy_question",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "retrieve",
+      "grade",
+      "generate"
+    ]
+  },
+  {
+    "question": "Do you ship to the UK and how long does it take?",
+    "category": "shipping",
+    "expected_intent": "policy_question",
+    "intent": "policy_question",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "retrieve",
+      "grade",
+      "generate"
+    ]
+  },
+  {
+    "question": "How long do I have to return something?",
+    "category": "returns",
+    "expected_intent": "policy_question",
+    "intent": "policy_question",
+    "route_accuracy": 1.0,
+    "correctness": 1.0,
+    "path": [
+      "classify",
+      "retrieve",
+      "grade",
+      "generate"
+    ]
+  }
+]

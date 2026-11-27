@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+langfuse/.env
+
+# node / generated / local backups
+node_modules/
+deck/out/*.backup.pptx
+deck/build.backup.js
+masterclass/
+.claude/

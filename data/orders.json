@@ -1,0 +1,50 @@
+[
+  {
+    "order_id": "1001",
+    "customer": "Alex Rivera",
+    "status": "delivered",
+    "items": [{"name": "AeroStand Laptop Stand", "price": 49.99, "final_sale": false}],
+    "total": 49.99,
+    "tracking": "VK-TRK-10011",
+    "carrier": "UPS",
+    "delivered_days_ago": 7
+  },
+  {
+    "order_id": "1002",
+    "customer": "Priya Nair",
+    "status": "shipped",
+    "items": [{"name": "PulseBuds Pro Headphones", "price": 129.0, "final_sale": false}],
+    "total": 129.0,
+    "tracking": "VK-TRK-77213",
+    "carrier": "FedEx",
+    "shipped_days_ago": 2,
+    "eta_days_from_now": 3
+  },
+  {
+    "order_id": "1003",
+    "customer": "Sam Okafor",
+    "status": "delivered",
+    "items": [{"name": "ViewMax 27 4K Monitor", "price": 289.0, "final_sale": false}],
+    "total": 289.0,
+    "tracking": "VK-TRK-30031",
+    "carrier": "UPS",
+    "delivered_days_ago": 58
+  },
+  {
+    "order_id": "1004",
+    "customer": "Mei Lin",
+    "status": "processing",
+    "items": [{"name": "KeyForge Mechanical Keyboard", "price": 79.0, "final_sale": false}],
+    "total": 79.0
+  },
+  {
+    "order_id": "1005",
+    "customer": "Jordan Blake",
+    "status": "delivered",
+    "items": [{"name": "ChargePad 15W Wireless Charger (Clearance)", "price": 19.99, "final_sale": true}],
+    "total": 19.99,
+    "tracking": "VK-TRK-50051",
+    "carrier": "USPS",
+    "delivered_days_ago": 4
+  }
+]

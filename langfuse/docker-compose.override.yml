@@ -1,0 +1,16 @@
+services:
+  # Web UI on 3100 because 3000 is often taken by other local dev servers.
+  langfuse-web:
+    ports: !override
+      - 127.0.0.1:3100:3000
+  minio:
+    ports: !override
+      - 127.0.0.1:9090:9000
+      - 127.0.0.1:9091:9001
+  langfuse-ai-gateway:
+    ports: !override
+      - 127.0.0.1:3031:3031
+  # Postgres is only used inside the Docker network; not publishing it avoids clashing
+  # with a PostgreSQL already installed on the host (port 5432).
+  postgres:
+    ports: !reset []

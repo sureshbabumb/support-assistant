@@ -1,0 +1,35 @@
+{
+  "policy": {
+    "trace_id": "b0ef636ba07c04c1a910de579063ed03",
+    "question": "What is your return policy for a laptop?",
+    "path": [
+      "classify",
+      "retrieve",
+      "grade",
+      "generate"
+    ],
+    "answer": "You can return most items, including laptops, within 30 days of delivery. To be eligible for a return, the item must be unused, undamaged, and in its original packaging with all accessories included. Please note that items returned in worse condition than they were shipped may be refused or partially refunded."
+  },
+  "order": {
+    "trace_id": "c2d77eedd65a0ddb390bd848d068d7e7",
+    "question": "Where is order 1002?",
+    "path": [
+      "classify",
+      "order_agent",
+      "order_tools",
+      "order_agent"
+    ],
+    "answer": "Order 1002 has shipped via FedEx with tracking number VK-TRK-77213. It was shipped on November 18, 2026, and is currently estimated to arrive by November 23, 2026."
+  },
+  "refund": {
+    "trace_id": "e48c94126cff86496af46d3af3c35aa5",
+    "question": "I want a refund for order 1001",
+    "path": [
+      "classify",
+      "refund_check",
+      "refund_approval",
+      "refund_finalize"
+    ],
+    "answer": "Good news: your refund of $49.99 for order 1001 was approved (reference RF-4E5E0F15). It goes back to your original payment method and should appear in 5 to 7 business days after we receive the returned item."
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How long do I have to return something?",
+    "reference": "30 days from the delivery date.",
+    "expected_intent": "policy_question",
+    "category": "returns"
+  },
+  {
+    "question": "Do you ship to the UK and how long does it take?",
+    "reference": "Yes, VoltKart ships to the UK (and Canada). International delivery takes 7 to 12 business days.",
+    "expected_intent": "policy_question",
+    "category": "shipping"
+  },
+  {
+    "question": "Is shipping free?",
+    "reference": "Standard shipping is free on orders over $50, otherwise it costs $5.99.",
+    "expected_intent": "policy_question",
+    "category": "shipping"
+  },
+  {
+    "question": "What does the warranty cover and does it include accidental damage?",
+    "reference": "A 1 year limited warranty covering manufacturing defects. Accidental damage is not covered unless the customer buys VoltCare+.",
+    "expected_intent": "policy_question",
+    "category": "warranty"
+  },
+  {
+    "question": "Can I return a clearance item I changed my mind about?",
+    "reference": "No. Clearance items are final sale and cannot be returned unless they arrive defective.",
+    "expected_intent": "policy_question",
+    "category": "returns"
+  },
+  {
+    "question": "Which payment methods do you accept?",
+    "reference": "Visa, MasterCard, American Express, PayPal, Apple Pay and VoltKart gift cards.",
+    "expected_intent": "policy_question",
+    "category": "payments"
+  },
+  {
+    "question": "Where is my order 1002?",
+    "reference": "Order 1002 has shipped and is in transit with FedEx, tracking number VK-TRK-77213, with an estimated delivery in about 3 days.",
+    "expected_intent": "order_status",
+    "category": "orders"
+  },
+  {
+    "question": "What's the status of order 1004?",
+    "reference": "Order 1004 is still processing and has not shipped yet.",
+    "expected_intent": "order_status",
+    "category": "orders"
+  },
+  {
+    "question": "I'd like a refund for order 1001 please.",
+    "reference": "Order 1001 is eligible. After approval the refund of $49.99 is issued to the original payment method and arrives in 5 to 7 business days.",
+    "expected_intent": "refund_request",
+    "category": "refunds"
+  },
+  {
+    "question": "Please refund order 1003.",
+    "reference": "Order 1003 is not eligible for a refund because it was delivered more than 30 days ago.",
+    "expected_intent": "refund_request",
+    "category": "refunds"
+  },
+  {
+    "question": "I want to speak to a real person.",
+    "reference": "The assistant hands the conversation to a human agent and provides a ticket number.",
+    "expected_intent": "human_request",
+    "category": "escalation"
+  },
+  {
+    "question": "Who won the 2022 football world cup?",
+    "reference": "The assistant politely says it can only help with VoltKart orders, shipping, returns, warranty and payments, and does not answer the trivia question.",
+    "expected_intent": "chitchat",
+    "category": "out_of_scope"
+  }
+]
